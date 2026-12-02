@@ -1,0 +1,388 @@
+{
+  "trilhas": [
+    {
+      "id": "trilha-javascript",
+      "nome": "Desenvolvimento Web com JavaScript",
+      "tecnologia": "JavaScript",
+      "nivel": "Iniciante",
+      "carga_total": 40,
+      "descricao": "Aprenda os fundamentos do JavaScript moderno e construa aplicações web interativas do zero, dominando ES6+, manipulação do DOM e consumo de APIs.",
+      "modulos": [
+        {
+          "numero": 1,
+          "titulo": "Fundamentos do JavaScript",
+          "duracao": 8,
+          "descricao": "Variáveis, tipos de dados, operadores e estruturas de controle.",
+          "conteudos": [
+            "Variáveis: var, let e const",
+            "Tipos primitivos e objetos",
+            "Operadores aritméticos, lógicos e de comparação",
+            "Estruturas condicionais: if/else e switch",
+            "Laços de repetição: for, while e do-while"
+          ]
+        },
+        {
+          "numero": 2,
+          "titulo": "Funções e Escopo",
+          "duracao": 6,
+          "descricao": "Funções tradicionais, arrow functions e closures.",
+          "conteudos": [
+            "Declaração e expressão de funções",
+            "Arrow functions e this",
+            "Parâmetros padrão e rest/spread",
+            "Closures e escopo léxico",
+            "Callbacks e higher-order functions"
+          ]
+        },
+        {
+          "numero": 3,
+          "titulo": "Arrays e Objetos",
+          "duracao": 8,
+          "descricao": "Manipulação de coleções e desestruturação.",
+          "conteudos": [
+            "Métodos de array: map, filter, reduce, find",
+            "Desestruturação de arrays e objetos",
+            "Spread e rest operator",
+            "Objetos literais e prototype",
+            "JSON: parse e stringify"
+          ]
+        },
+        {
+          "numero": 4,
+          "titulo": "Assincronicidade",
+          "duracao": 8,
+          "descricao": "Promises, async/await e consumo de APIs REST.",
+          "conteudos": [
+            "Event Loop e Call Stack",
+            "Callbacks e Pyramid of Doom",
+            "Promises: then, catch, finally",
+            "Async/Await",
+            "Fetch API e consumo de REST APIs",
+            "Tratamento de erros assíncronos"
+          ]
+        },
+        {
+          "numero": 5,
+          "titulo": "Manipulação do DOM",
+          "duracao": 10,
+          "descricao": "Interatividade no navegador com eventos e manipulação de elementos.",
+          "conteudos": [
+            "Seletores: getElementById, querySelector",
+            "Criação e remoção de elementos",
+            "Eventos: click, submit, keydown",
+            "Event delegation",
+            "LocalStorage e SessionStorage",
+            "Projeto final: To-Do List interativa"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "trilha-python",
+      "nome": "Python para Data Science",
+      "tecnologia": "Python",
+      "nivel": "Intermediário",
+      "carga_total": 50,
+      "descricao": "Domine Python aplicado à ciência de dados, desde a manipulação de dados com Pandas até visualizações avançadas e introdução ao Machine Learning.",
+      "modulos": [
+        {
+          "numero": 1,
+          "titulo": "Python Essencial",
+          "duracao": 8,
+          "descricao": "Revisão dos fundamentos de Python com foco em data science.",
+          "conteudos": [
+            "Tipos de dados e estruturas: listas, dicionários, sets, tuplas",
+            "List comprehensions e generators",
+            "Funções lambda, map, filter e zip",
+            "Leitura e escrita de arquivos (CSV, JSON, TXT)",
+            "Tratamento de exceções"
+          ]
+        },
+        {
+          "numero": 2,
+          "titulo": "NumPy e Computação Numérica",
+          "duracao": 8,
+          "descricao": "Arrays multidimensionais e operações vetorizadas.",
+          "conteudos": [
+            "Arrays e ndarray",
+            "Indexação e slicing",
+            "Operações matemáticas vetorizadas",
+            "Broadcasting",
+            "Álgebra linear com NumPy"
+          ]
+        },
+        {
+          "numero": 3,
+          "titulo": "Pandas para Análise de Dados",
+          "duracao": 12,
+          "descricao": "Manipulação e análise de datasets reais.",
+          "conteudos": [
+            "Series e DataFrames",
+            "Leitura de CSV, Excel e JSON",
+            "Filtragem, seleção e agrupamento",
+            "Tratamento de valores nulos",
+            "Merge, join e concatenação",
+            "Análise exploratória (EDA)"
+          ]
+        },
+        {
+          "numero": 4,
+          "titulo": "Visualização de Dados",
+          "duracao": 10,
+          "descricao": "Criação de gráficos e dashboards com Matplotlib e Seaborn.",
+          "conteudos": [
+            "Gráficos de linha, barra e dispersão com Matplotlib",
+            "Heatmaps e pairplots com Seaborn",
+            "Customização de estilos",
+            "Visualizações interativas com Plotly",
+            "Storytelling com dados"
+          ]
+        },
+        {
+          "numero": 5,
+          "titulo": "Introdução ao Machine Learning",
+          "duracao": 12,
+          "descricao": "Conceitos e prática com Scikit-learn.",
+          "conteudos": [
+            "Tipos de aprendizado: supervisionado e não supervisionado",
+            "Regressão linear e logística",
+            "Árvores de decisão e Random Forest",
+            "Avaliação de modelos: métricas e cross-validation",
+            "Pipeline com Scikit-learn",
+            "Projeto final: predição com dataset real"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "trilha-react",
+      "nome": "Frontend Moderno com React",
+      "tecnologia": "React",
+      "nivel": "Intermediário",
+      "carga_total": 45,
+      "descricao": "Construa interfaces modernas e escaláveis com React, explorando hooks, gerenciamento de estado, roteamento e integração com APIs.",
+      "modulos": [
+        {
+          "numero": 1,
+          "titulo": "Fundamentos do React",
+          "duracao": 8,
+          "descricao": "JSX, componentes e props.",
+          "conteudos": [
+            "O que é React e Virtual DOM",
+            "JSX: sintaxe e expressões",
+            "Componentes funcionais",
+            "Props e prop-types",
+            "Renderização condicional e listas"
+          ]
+        },
+        {
+          "numero": 2,
+          "titulo": "Hooks Essenciais",
+          "duracao": 10,
+          "descricao": "useState, useEffect e hooks customizados.",
+          "conteudos": [
+            "useState: estado local",
+            "useEffect: efeitos colaterais e ciclo de vida",
+            "useRef e useMemo",
+            "useCallback",
+            "Criação de custom hooks"
+          ]
+        },
+        {
+          "numero": 3,
+          "titulo": "Gerenciamento de Estado",
+          "duracao": 10,
+          "descricao": "Context API e introdução ao Redux.",
+          "conteudos": [
+            "Prop drilling e seus problemas",
+            "Context API",
+            "useReducer",
+            "Redux Toolkit: slice e store",
+            "Comparativo: Context vs Redux"
+          ]
+        },
+        {
+          "numero": 4,
+          "titulo": "Roteamento e Navegação",
+          "duracao": 7,
+          "descricao": "React Router DOM para SPAs.",
+          "conteudos": [
+            "BrowserRouter e Routes",
+            "Rotas dinâmicas com useParams",
+            "Rotas protegidas (private routes)",
+            "useNavigate e redirecionamentos",
+            "Lazy loading de rotas"
+          ]
+        },
+        {
+          "numero": 5,
+          "titulo": "Integração com APIs e Deploy",
+          "duracao": 10,
+          "descricao": "Consumo de APIs REST e publicação da aplicação.",
+          "conteudos": [
+            "Fetch e Axios",
+            "React Query para cache e sincronização",
+            "Variáveis de ambiente",
+            "Build de produção com Vite",
+            "Deploy na Vercel e Netlify",
+            "Projeto final: aplicação full CRUD"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "trilha-java",
+      "nome": "Desenvolvimento Backend com Java",
+      "tecnologia": "Java",
+      "nivel": "Avançado",
+      "carga_total": 60,
+      "descricao": "Torne-se um desenvolvedor Java sênior dominando POO avançada, Spring Boot, APIs REST, persistência com JPA/Hibernate e microsserviços.",
+      "modulos": [
+        {
+          "numero": 1,
+          "titulo": "Java Moderno (Java 17+)",
+          "duracao": 10,
+          "descricao": "Recursos modernos da linguagem.",
+          "conteudos": [
+            "Records e classes imutáveis",
+            "Sealed classes e pattern matching",
+            "Text blocks e switch expressions",
+            "Stream API avançada",
+            "Optional e tratamento funcional de nulos"
+          ]
+        },
+        {
+          "numero": 2,
+          "titulo": "Spring Boot do Zero",
+          "duracao": 12,
+          "descricao": "Construção de APIs REST com Spring Boot.",
+          "conteudos": [
+            "Spring Initializr e estrutura de projeto",
+            "Controllers, Services e Repositories",
+            "DTOs e validação com Bean Validation",
+            "Tratamento global de exceções",
+            "Documentação com Swagger/OpenAPI"
+          ]
+        },
+        {
+          "numero": 3,
+          "titulo": "Persistência com JPA e Hibernate",
+          "duracao": 12,
+          "descricao": "ORM, relacionamentos e consultas avançadas.",
+          "conteudos": [
+            "Entidades e mapeamento JPA",
+            "Relacionamentos: @OneToMany, @ManyToMany",
+            "JPQL e Criteria API",
+            "Spring Data JPA e Query Methods",
+            "Migrations com Flyway"
+          ]
+        },
+        {
+          "numero": 4,
+          "titulo": "Segurança com Spring Security",
+          "duracao": 10,
+          "descricao": "Autenticação e autorização com JWT.",
+          "conteudos": [
+            "Filtros de segurança",
+            "Autenticação com JWT",
+            "Roles e permissões",
+            "OAuth2 e integração social",
+            "CORS e CSRF"
+          ]
+        },
+        {
+          "numero": 5,
+          "titulo": "Microsserviços e Cloud",
+          "duracao": 16,
+          "descricao": "Arquitetura de microsserviços com Spring Cloud.",
+          "conteudos": [
+            "Arquitetura de microsserviços",
+            "Service Discovery com Eureka",
+            "API Gateway com Spring Cloud Gateway",
+            "Comunicação síncrona (Feign) e assíncrona (Kafka)",
+            "Docker e containerização",
+            "Deploy no Railway/Render",
+            "Projeto final: sistema de e-commerce microsserviços"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "trilha-devops",
+      "nome": "DevOps & Cloud Practitioner",
+      "tecnologia": "DevOps",
+      "nivel": "Intermediário",
+      "carga_total": 55,
+      "descricao": "Aprenda as práticas e ferramentas essenciais de DevOps: CI/CD, containers, orquestração com Kubernetes e monitoramento em ambientes de nuvem.",
+      "modulos": [
+        {
+          "numero": 1,
+          "titulo": "Linux e Redes para DevOps",
+          "duracao": 8,
+          "descricao": "Fundamentos de infraestrutura.",
+          "conteudos": [
+            "Comandos essenciais do Linux",
+            "Shell scripting",
+            "Gerenciamento de processos e serviços",
+            "Fundamentos de redes: TCP/IP, DNS, HTTP",
+            "SSH e chaves criptográficas"
+          ]
+        },
+        {
+          "numero": 2,
+          "titulo": "Docker e Containers",
+          "duracao": 12,
+          "descricao": "Containerização de aplicações.",
+          "conteudos": [
+            "Conceitos de containers vs VMs",
+            "Dockerfile e imagens",
+            "Volumes e networks",
+            "Docker Compose",
+            "Registry: Docker Hub e ECR"
+          ]
+        },
+        {
+          "numero": 3,
+          "titulo": "Kubernetes",
+          "duracao": 15,
+          "descricao": "Orquestração de containers em produção.",
+          "conteudos": [
+            "Arquitetura do Kubernetes",
+            "Pods, Deployments e Services",
+            "ConfigMaps e Secrets",
+            "Ingress e Load Balancing",
+            "Helm charts",
+            "Monitoramento com Prometheus e Grafana"
+          ]
+        },
+        {
+          "numero": 4,
+          "titulo": "CI/CD com GitHub Actions",
+          "duracao": 10,
+          "descricao": "Automação de pipelines de entrega.",
+          "conteudos": [
+            "Conceitos de CI/CD",
+            "Workflows e Actions",
+            "Build, test e deploy automatizados",
+            "Variáveis e secrets",
+            "Integração com Docker e Kubernetes"
+          ]
+        },
+        {
+          "numero": 5,
+          "titulo": "Cloud AWS Essentials",
+          "duracao": 10,
+          "descricao": "Serviços fundamentais da AWS.",
+          "conteudos": [
+            "IAM: usuários, grupos e políticas",
+            "EC2: instâncias e grupos de segurança",
+            "S3: armazenamento e políticas de bucket",
+            "RDS e DynamoDB",
+            "Lambda e serverless",
+            "Projeto final: deploy de aplicação na AWS"
+          ]
+        }
+      ]
+    }
+  ]
+}

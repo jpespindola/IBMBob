@@ -1,0 +1,1138 @@
+{
+  "trilhas": [
+    {
+      "id": "trilha-001",
+      "nome": "Java Developer Completo",
+      "tecnologia": "Java",
+      "nivel": "Iniciante",
+      "numero_de_modulos": 12,
+      "xp_total": 18500,
+      "badges_disponiveis": [
+        "Java Fundamentals",
+        "OOP Master",
+        "Spring Boot Starter",
+        "Java Developer"
+      ],
+      "promocoes": {
+        "desconto_percentual": 30,
+        "validade": "2025-08-31",
+        "codigo": "JAVA30",
+        "descricao": "30% de desconto na certificação final ao concluir a trilha"
+      },
+      "lives_ao_vivo": [
+        {
+          "titulo": "Java 21 — O que há de novo?",
+          "data": "2025-07-10",
+          "horario": "19:00",
+          "instrutor": "Gleyson Sampaio",
+          "plataforma": "YouTube DIO"
+        },
+        {
+          "titulo": "Spring Boot na Prática",
+          "data": "2025-07-24",
+          "horario": "20:00",
+          "instrutor": "José Carlos Machado",
+          "plataforma": "YouTube DIO"
+        }
+      ]
+    },
+    {
+      "id": "trilha-002",
+      "nome": "Python para Data Science",
+      "tecnologia": "Python",
+      "nivel": "Intermediário",
+      "numero_de_modulos": 15,
+      "xp_total": 24000,
+      "badges_disponiveis": [
+        "Python Basics",
+        "Pandas Expert",
+        "Data Visualization",
+        "Machine Learning Starter",
+        "Data Scientist"
+      ],
+      "promocoes": {
+        "desconto_percentual": 25,
+        "validade": "2025-09-15",
+        "codigo": "PYDATA25",
+        "descricao": "25% de desconto em cursos adicionais de ML ao completar a trilha"
+      },
+      "lives_ao_vivo": [
+        {
+          "titulo": "Análise Exploratória com Pandas",
+          "data": "2025-07-08",
+          "horario": "19:30",
+          "instrutor": "Cassiano Peres",
+          "plataforma": "YouTube DIO"
+        },
+        {
+          "titulo": "Visualização de Dados com Matplotlib e Seaborn",
+          "data": "2025-07-22",
+          "horario": "20:00",
+          "instrutor": "Felipe Silva",
+          "plataforma": "YouTube DIO"
+        },
+        {
+          "titulo": "Introdução ao Scikit-Learn",
+          "data": "2025-08-05",
+          "horario": "19:00",
+          "instrutor": "Cassiano Peres",
+          "plataforma": "YouTube DIO"
+        }
+      ]
+    },
+    {
+      "id": "trilha-003",
+      "nome": "Frontend com React",
+      "tecnologia": "React / JavaScript",
+      "nivel": "Intermediário",
+      "numero_de_modulos": 14,
+      "xp_total": 21000,
+      "badges_disponiveis": [
+        "HTML5 & CSS3",
+        "JavaScript ES6+",
+        "React Foundations",
+        "Hooks Master",
+        "Frontend Developer"
+      ],
+      "promocoes": {
+        "desconto_percentual": 20,
+        "validade": "2025-08-20",
+        "codigo": "REACT20",
+        "descricao": "20% de desconto na certificação React Developer ao concluir"
+      },
+      "lives_ao_vivo": [
+        {
+          "titulo": "Criando um App com React do Zero",
+          "data": "2025-07-12",
+          "horario": "18:00",
+          "instrutor": "Michele Ambrosio",
+          "plataforma": "YouTube DIO"
+        },
+        {
+          "titulo": "Estado Global com Redux Toolkit",
+          "data": "2025-07-26",
+          "horario": "19:00",
+          "instrutor": "Lucas Gomes",
+          "plataforma": "YouTube DIO"
+        }
+      ]
+    },
+    {
+      "id": "trilha-004",
+      "nome": "Cloud AWS Foundations",
+      "tecnologia": "Amazon Web Services",
+      "nivel": "Iniciante",
+      "numero_de_modulos": 10,
+      "xp_total": 16000,
+      "badges_disponiveis": [
+        "Cloud Concepts",
+        "AWS Core Services",
+        "AWS Security Basics",
+        "Cloud Practitioner Ready"
+      ],
+      "promocoes": {
+        "desconto_percentual": 40,
+        "validade": "2025-07-31",
+        "codigo": "AWS40",
+        "descricao": "40% de desconto no simulado oficial AWS Cloud Practitioner"
+      },
+      "lives_ao_vivo": [
+        {
+          "titulo": "Introdução à AWS — EC2, S3 e IAM",
+          "data": "2025-07-09",
+          "horario": "20:00",
+          "instrutor": "Sandeco Macedo",
+          "plataforma": "YouTube DIO"
+        }
+      ]
+    },
+    {
+      "id": "trilha-005",
+      "nome": "DevOps & CI/CD com GitHub Actions",
+      "tecnologia": "DevOps / GitHub",
+      "nivel": "Avançado",
+      "numero_de_modulos": 16,
+      "xp_total": 28000,
+      "badges_disponiveis": [
+        "Git Expert",
+        "Docker Mastery",
+        "Kubernetes Basics",
+        "CI/CD Engineer",
+        "DevOps Professional"
+      ],
+      "promocoes": {
+        "desconto_percentual": 15,
+        "validade": "2025-10-01",
+        "codigo": "DEVOPS15",
+        "descricao": "15% de desconto em qualquer bootcamp DevOps parceiro"
+      },
+      "lives_ao_vivo": [
+        {
+          "titulo": "Pipeline CI/CD do Zero com GitHub Actions",
+          "data": "2025-07-15",
+          "horario": "19:00",
+          "instrutor": "Venilton FalvoJr",
+          "plataforma": "YouTube DIO"
+        },
+        {
+          "titulo": "Kubernetes na Prática",
+          "data": "2025-07-29",
+          "horario": "20:00",
+          "instrutor": "Denilson Bonatti",
+          "plataforma": "YouTube DIO"
+        }
+      ]
+    },
+    {
+      "id": "trilha-006",
+      "nome": "TypeScript Full Stack",
+      "tecnologia": "TypeScript / Node.js",
+      "nivel": "Intermediário",
+      "numero_de_modulos": 13,
+      "xp_total": 22000,
+      "badges_disponiveis": [
+        "TypeScript Fundamentals",
+        "Node.js Backend",
+        "REST API Builder",
+        "Full Stack Developer"
+      ],
+      "promocoes": {
+        "desconto_percentual": 20,
+        "validade": "2025-09-01",
+        "codigo": "TS20",
+        "descricao": "20% de desconto em trilhas Node.js avançadas"
+      },
+      "lives_ao_vivo": [
+        {
+          "titulo": "TypeScript do Zero — Tipos e Interfaces",
+          "data": "2025-07-11",
+          "horario": "19:00",
+          "instrutor": "Nathally Souza",
+          "plataforma": "YouTube DIO"
+        },
+        {
+          "titulo": "API RESTful com Fastify e TypeScript",
+          "data": "2025-08-01",
+          "horario": "20:00",
+          "instrutor": "Nathally Souza",
+          "plataforma": "YouTube DIO"
+        }
+      ]
+    },
+    {
+      "id": "trilha-007",
+      "nome": "Inteligência Artificial com Azure OpenAI",
+      "tecnologia": "Azure AI / OpenAI",
+      "nivel": "Avançado",
+      "numero_de_modulos": 18,
+      "xp_total": 32000,
+      "badges_disponiveis": [
+        "AI Fundamentals",
+        "Prompt Engineering",
+        "LLM Integration",
+        "Azure AI Developer",
+        "Generative AI Expert"
+      ],
+      "promocoes": {
+        "desconto_percentual": 35,
+        "validade": "2025-08-15",
+        "codigo": "AZAI35",
+        "descricao": "35% de desconto na certificação AI-900 via parceiros"
+      },
+      "lives_ao_vivo": [
+        {
+          "titulo": "Criando Chatbots com Azure OpenAI",
+          "data": "2025-07-07",
+          "horario": "19:00",
+          "instrutor": "Henrique Eduardo",
+          "plataforma": "YouTube DIO"
+        },
+        {
+          "titulo": "RAG com LangChain e Azure",
+          "data": "2025-07-21",
+          "horario": "20:00",
+          "instrutor": "Henrique Eduardo",
+          "plataforma": "YouTube DIO"
+        },
+        {
+          "titulo": "Fine-Tuning de LLMs na Prática",
+          "data": "2025-08-04",
+          "horario": "19:30",
+          "instrutor": "Bruno Arenales",
+          "plataforma": "YouTube DIO"
+        }
+      ]
+    },
+    {
+      "id": "trilha-008",
+      "nome": "Android com Kotlin",
+      "tecnologia": "Kotlin / Android",
+      "nivel": "Intermediário",
+      "numero_de_modulos": 11,
+      "xp_total": 19500,
+      "badges_disponiveis": [
+        "Kotlin Basics",
+        "Android UI Developer",
+        "Jetpack Compose",
+        "Android Developer"
+      ],
+      "promocoes": {
+        "desconto_percentual": 25,
+        "validade": "2025-09-30",
+        "codigo": "KOTLIN25",
+        "descricao": "25% de desconto em cursos avançados de Flutter e multiplataforma"
+      },
+      "lives_ao_vivo": [
+        {
+          "titulo": "Jetpack Compose — Criando UI Modernas",
+          "data": "2025-07-17",
+          "horario": "19:00",
+          "instrutor": "Renan Johannsen",
+          "plataforma": "YouTube DIO"
+        }
+      ]
+    },
+    {
+      "id": "trilha-009",
+      "nome": "Banco de Dados SQL e NoSQL",
+      "tecnologia": "SQL / MongoDB",
+      "nivel": "Iniciante",
+      "numero_de_modulos": 9,
+      "xp_total": 14000,
+      "badges_disponiveis": [
+        "SQL Fundamentals",
+        "PostgreSQL Expert",
+        "MongoDB Starter",
+        "Database Developer"
+      ],
+      "promocoes": {
+        "desconto_percentual": 20,
+        "validade": "2025-08-31",
+        "codigo": "DB20",
+        "descricao": "20% de desconto no bootcamp de DBA Avançado"
+      },
+      "lives_ao_vivo": [
+        {
+          "titulo": "SQL na Prática — Joins e Subqueries",
+          "data": "2025-07-14",
+          "horario": "19:00",
+          "instrutor": "Juliana Mascarenhas",
+          "plataforma": "YouTube DIO"
+        },
+        {
+          "titulo": "MongoDB para Iniciantes",
+          "data": "2025-07-28",
+          "horario": "20:00",
+          "instrutor": "Juliana Mascarenhas",
+          "plataforma": "YouTube DIO"
+        }
+      ]
+    },
+    {
+      "id": "trilha-010",
+      "nome": "Flutter Multiplataforma",
+      "tecnologia": "Flutter / Dart",
+      "nivel": "Intermediário",
+      "numero_de_modulos": 13,
+      "xp_total": 20500,
+      "badges_disponiveis": [
+        "Dart Fundamentals",
+        "Flutter Widgets",
+        "State Management",
+        "Flutter Developer"
+      ],
+      "promocoes": {
+        "desconto_percentual": 30,
+        "validade": "2025-09-01",
+        "codigo": "FLUTTER30",
+        "descricao": "30% de desconto na trilha Android com Kotlin ao combinar as duas trilhas"
+      },
+      "lives_ao_vivo": [
+        {
+          "titulo": "Flutter com Firebase — App Completo",
+          "data": "2025-07-16",
+          "horario": "20:00",
+          "instrutor": "Angelo Cassiano",
+          "plataforma": "YouTube DIO"
+        },
+        {
+          "titulo": "Gerenciamento de Estado com Riverpod",
+          "data": "2025-07-30",
+          "horario": "19:30",
+          "instrutor": "Angelo Cassiano",
+          "plataforma": "YouTube DIO"
+        }
+      ]
+    },
+    {
+      "id": "trilha-011",
+      "nome": "Segurança da Informação — CyberSecurity",
+      "tecnologia": "CyberSecurity",
+      "nivel": "Avançado",
+      "numero_de_modulos": 17,
+      "xp_total": 30000,
+      "badges_disponiveis": [
+        "Security Fundamentals",
+        "Network Security",
+        "Ethical Hacking",
+        "Pentesting Basics",
+        "Cyber Security Professional"
+      ],
+      "promocoes": {
+        "desconto_percentual": 20,
+        "validade": "2025-10-31",
+        "codigo": "CYBER20",
+        "descricao": "20% de desconto em simulados CompTIA Security+"
+      },
+      "lives_ao_vivo": [
+        {
+          "titulo": "Introdução ao Pentest com Kali Linux",
+          "data": "2025-07-18",
+          "horario": "20:00",
+          "instrutor": "Rodrigo Hübner",
+          "plataforma": "YouTube DIO"
+        },
+        {
+          "titulo": "OWASP Top 10 — Vulnerabilidades Web",
+          "data": "2025-08-01",
+          "horario": "19:00",
+          "instrutor": "Rodrigo Hübner",
+          "plataforma": "YouTube DIO"
+        }
+      ]
+    },
+    {
+      "id": "trilha-012",
+      "nome": ".NET com C# para APIs",
+      "tecnologia": "C# / .NET",
+      "nivel": "Intermediário",
+      "numero_de_modulos": 12,
+      "xp_total": 20000,
+      "badges_disponiveis": [
+        "C# Foundations",
+        "ASP.NET Core",
+        "Entity Framework",
+        ".NET Developer"
+      ],
+      "promocoes": {
+        "desconto_percentual": 25,
+        "validade": "2025-09-15",
+        "codigo": "DOTNET25",
+        "descricao": "25% de desconto em cursos avançados de microserviços com .NET"
+      },
+      "lives_ao_vivo": [
+        {
+          "titulo": "Criando API RESTful com ASP.NET Core",
+          "data": "2025-07-10",
+          "horario": "20:00",
+          "instrutor": "Dio .NET Expert",
+          "plataforma": "YouTube DIO"
+        },
+        {
+          "titulo": "Autenticação JWT com C#",
+          "data": "2025-07-24",
+          "horario": "19:30",
+          "instrutor": "Dio .NET Expert",
+          "plataforma": "YouTube DIO"
+        }
+      ]
+    },
+    {
+      "id": "trilha-013",
+      "nome": "Machine Learning com Python",
+      "tecnologia": "Python / ML",
+      "nivel": "Avançado",
+      "numero_de_modulos": 20,
+      "xp_total": 38000,
+      "badges_disponiveis": [
+        "Supervised Learning",
+        "Unsupervised Learning",
+        "Deep Learning Basics",
+        "Model Deployment",
+        "Machine Learning Engineer"
+      ],
+      "promocoes": {
+        "desconto_percentual": 30,
+        "validade": "2025-08-30",
+        "codigo": "ML30",
+        "descricao": "30% de desconto em trilhas de Deep Learning e NLP"
+      },
+      "lives_ao_vivo": [
+        {
+          "titulo": "Redes Neurais com Keras do Zero",
+          "data": "2025-07-09",
+          "horario": "19:00",
+          "instrutor": "Cassiano Peres",
+          "plataforma": "YouTube DIO"
+        },
+        {
+          "titulo": "Deploy de Modelos ML com FastAPI",
+          "data": "2025-07-23",
+          "horario": "20:00",
+          "instrutor": "Felipe Silva",
+          "plataforma": "YouTube DIO"
+        },
+        {
+          "titulo": "Detecção de Anomalias com AutoML",
+          "data": "2025-08-06",
+          "horario": "19:30",
+          "instrutor": "Cassiano Peres",
+          "plataforma": "YouTube DIO"
+        }
+      ]
+    },
+    {
+      "id": "trilha-014",
+      "nome": "Vue.js do Básico ao Avançado",
+      "tecnologia": "Vue.js / JavaScript",
+      "nivel": "Intermediário",
+      "numero_de_modulos": 11,
+      "xp_total": 17500,
+      "badges_disponiveis": [
+        "Vue Fundamentals",
+        "Vuex & Pinia",
+        "Vue Router",
+        "Vue Developer"
+      ],
+      "promocoes": {
+        "desconto_percentual": 15,
+        "validade": "2025-09-01",
+        "codigo": "VUE15",
+        "descricao": "15% de desconto ao combinar com a trilha TypeScript Full Stack"
+      },
+      "lives_ao_vivo": [
+        {
+          "titulo": "Vue 3 com Composition API",
+          "data": "2025-07-13",
+          "horario": "19:00",
+          "instrutor": "Ana Paula Costa",
+          "plataforma": "YouTube DIO"
+        }
+      ]
+    },
+    {
+      "id": "trilha-015",
+      "nome": "Google Cloud Professional",
+      "tecnologia": "Google Cloud Platform",
+      "nivel": "Avançado",
+      "numero_de_modulos": 19,
+      "xp_total": 34000,
+      "badges_disponiveis": [
+        "GCP Fundamentals",
+        "BigQuery Specialist",
+        "Kubernetes on GKE",
+        "GCP DevOps",
+        "Google Cloud Architect"
+      ],
+      "promocoes": {
+        "desconto_percentual": 40,
+        "validade": "2025-07-31",
+        "codigo": "GCP40",
+        "descricao": "40% de desconto em simulados GCP Associate Cloud Engineer"
+      },
+      "lives_ao_vivo": [
+        {
+          "titulo": "BigQuery na Prática — Análise de Dados",
+          "data": "2025-07-07",
+          "horario": "19:00",
+          "instrutor": "Érico Moura",
+          "plataforma": "YouTube DIO"
+        },
+        {
+          "titulo": "Cloud Run e Cloud Functions",
+          "data": "2025-07-21",
+          "horario": "20:00",
+          "instrutor": "Érico Moura",
+          "plataforma": "YouTube DIO"
+        }
+      ]
+    },
+    {
+      "id": "trilha-016",
+      "nome": "Desenvolvimento de Jogos com Unity",
+      "tecnologia": "Unity / C#",
+      "nivel": "Iniciante",
+      "numero_de_modulos": 10,
+      "xp_total": 15000,
+      "badges_disponiveis": [
+        "Unity Basics",
+        "2D Game Developer",
+        "3D Fundamentals",
+        "Game Developer"
+      ],
+      "promocoes": {
+        "desconto_percentual": 20,
+        "validade": "2025-10-15",
+        "codigo": "UNITY20",
+        "descricao": "20% de desconto em cursos avançados de Shader Graph e VR"
+      },
+      "lives_ao_vivo": [
+        {
+          "titulo": "Criando seu Primeiro Jogo 2D com Unity",
+          "data": "2025-07-19",
+          "horario": "15:00",
+          "instrutor": "Marcos Mariano",
+          "plataforma": "YouTube DIO"
+        },
+        {
+          "titulo": "Física e Colisões no Unity",
+          "data": "2025-08-02",
+          "horario": "15:00",
+          "instrutor": "Marcos Mariano",
+          "plataforma": "YouTube DIO"
+        }
+      ]
+    },
+    {
+      "id": "trilha-017",
+      "nome": "Blockchain e Web3",
+      "tecnologia": "Blockchain / Solidity",
+      "nivel": "Avançado",
+      "numero_de_modulos": 15,
+      "xp_total": 29000,
+      "badges_disponiveis": [
+        "Blockchain Basics",
+        "Solidity Developer",
+        "Smart Contracts",
+        "DeFi & NFT",
+        "Web3 Developer"
+      ],
+      "promocoes": {
+        "desconto_percentual": 35,
+        "validade": "2025-09-20",
+        "codigo": "WEB3-35",
+        "descricao": "35% de desconto ao matricular em bootcamp Web3 parceiro"
+      },
+      "lives_ao_vivo": [
+        {
+          "titulo": "Criando seu Primeiro Smart Contract",
+          "data": "2025-07-08",
+          "horario": "20:00",
+          "instrutor": "Ricardo Zago",
+          "plataforma": "YouTube DIO"
+        },
+        {
+          "titulo": "NFTs — Do Contrato ao Marketplace",
+          "data": "2025-07-22",
+          "horario": "20:00",
+          "instrutor": "Ricardo Zago",
+          "plataforma": "YouTube DIO"
+        }
+      ]
+    },
+    {
+      "id": "trilha-018",
+      "nome": "Engenharia de Dados com Apache Spark",
+      "tecnologia": "Apache Spark / Python",
+      "nivel": "Avançado",
+      "numero_de_modulos": 18,
+      "xp_total": 33000,
+      "badges_disponiveis": [
+        "Big Data Fundamentals",
+        "PySpark Expert",
+        "Delta Lake Specialist",
+        "Data Pipeline Engineer",
+        "Data Engineer"
+      ],
+      "promocoes": {
+        "desconto_percentual": 25,
+        "validade": "2025-10-01",
+        "codigo": "SPARK25",
+        "descricao": "25% de desconto em certificações Databricks parceiras"
+      },
+      "lives_ao_vivo": [
+        {
+          "titulo": "Introdução ao PySpark",
+          "data": "2025-07-10",
+          "horario": "19:00",
+          "instrutor": "Lucas Viana",
+          "plataforma": "YouTube DIO"
+        },
+        {
+          "titulo": "Data Lakehouse com Delta Lake e Databricks",
+          "data": "2025-07-24",
+          "horario": "20:00",
+          "instrutor": "Lucas Viana",
+          "plataforma": "YouTube DIO"
+        },
+        {
+          "titulo": "Streaming de Dados com Kafka e Spark",
+          "data": "2025-08-07",
+          "horario": "19:30",
+          "instrutor": "Lucas Viana",
+          "plataforma": "YouTube DIO"
+        }
+      ]
+    },
+    {
+      "id": "trilha-019",
+      "nome": "iOS com Swift",
+      "tecnologia": "Swift / iOS",
+      "nivel": "Intermediário",
+      "numero_de_modulos": 12,
+      "xp_total": 21000,
+      "badges_disponiveis": [
+        "Swift Basics",
+        "UIKit Developer",
+        "SwiftUI Mastery",
+        "iOS Developer"
+      ],
+      "promocoes": {
+        "desconto_percentual": 20,
+        "validade": "2025-09-30",
+        "codigo": "SWIFT20",
+        "descricao": "20% de desconto em cursos avançados de SwiftUI e Core Data"
+      },
+      "lives_ao_vivo": [
+        {
+          "titulo": "Construindo Apps com SwiftUI",
+          "data": "2025-07-11",
+          "horario": "19:00",
+          "instrutor": "Paulo Henrique",
+          "plataforma": "YouTube DIO"
+        }
+      ]
+    },
+    {
+      "id": "trilha-020",
+      "nome": "DevOps com Azure",
+      "tecnologia": "Microsoft Azure",
+      "nivel": "Avançado",
+      "numero_de_modulos": 16,
+      "xp_total": 29500,
+      "badges_disponiveis": [
+        "Azure Fundamentals",
+        "Azure DevOps Pipelines",
+        "Terraform on Azure",
+        "Azure Kubernetes Service",
+        "Azure DevOps Professional"
+      ],
+      "promocoes": {
+        "desconto_percentual": 40,
+        "validade": "2025-07-31",
+        "codigo": "AZDEVOPS40",
+        "descricao": "40% de desconto no simulado AZ-400 Azure DevOps Engineer"
+      },
+      "lives_ao_vivo": [
+        {
+          "titulo": "Azure DevOps Pipelines do Zero",
+          "data": "2025-07-15",
+          "horario": "19:00",
+          "instrutor": "Henrique Eduardo",
+          "plataforma": "YouTube DIO"
+        },
+        {
+          "titulo": "Infraestrutura como Código com Terraform + Azure",
+          "data": "2025-07-29",
+          "horario": "20:00",
+          "instrutor": "Denilson Bonatti",
+          "plataforma": "YouTube DIO"
+        }
+      ]
+    },
+    {
+      "id": "trilha-021",
+      "nome": "NLP — Processamento de Linguagem Natural",
+      "tecnologia": "Python / NLP",
+      "nivel": "Avançado",
+      "numero_de_modulos": 14,
+      "xp_total": 27500,
+      "badges_disponiveis": [
+        "Text Processing Basics",
+        "Transformer Models",
+        "BERT & GPT Fine-tuning",
+        "NLP Engineer"
+      ],
+      "promocoes": {
+        "desconto_percentual": 30,
+        "validade": "2025-09-01",
+        "codigo": "NLP30",
+        "descricao": "30% de desconto em trilhas de IA Generativa e LLMs"
+      },
+      "lives_ao_vivo": [
+        {
+          "titulo": "Trabalhando com Transformers e Hugging Face",
+          "data": "2025-07-16",
+          "horario": "20:00",
+          "instrutor": "Bruno Arenales",
+          "plataforma": "YouTube DIO"
+        },
+        {
+          "titulo": "Classificação de Textos com BERT",
+          "data": "2025-07-30",
+          "horario": "19:30",
+          "instrutor": "Bruno Arenales",
+          "plataforma": "YouTube DIO"
+        }
+      ]
+    },
+    {
+      "id": "trilha-022",
+      "nome": "Ruby on Rails Full Stack",
+      "tecnologia": "Ruby / Rails",
+      "nivel": "Iniciante",
+      "numero_de_modulos": 10,
+      "xp_total": 16000,
+      "badges_disponiveis": [
+        "Ruby Fundamentals",
+        "Rails MVC",
+        "ActiveRecord Expert",
+        "Rails Developer"
+      ],
+      "promocoes": {
+        "desconto_percentual": 20,
+        "validade": "2025-09-30",
+        "codigo": "RUBY20",
+        "descricao": "20% de desconto em bootcamp de desenvolvimento ágil com Rails"
+      },
+      "lives_ao_vivo": [
+        {
+          "titulo": "Rails — CRUD Completo em 2 Horas",
+          "data": "2025-07-12",
+          "horario": "10:00",
+          "instrutor": "Rodrigo Ferreira",
+          "plataforma": "YouTube DIO"
+        }
+      ]
+    },
+    {
+      "id": "trilha-023",
+      "nome": "Microsserviços com Go Lang",
+      "tecnologia": "Go / Microservices",
+      "nivel": "Avançado",
+      "numero_de_modulos": 15,
+      "xp_total": 28000,
+      "badges_disponiveis": [
+        "Go Fundamentals",
+        "Go Concurrency",
+        "gRPC Expert",
+        "Microservices Architect",
+        "Go Developer"
+      ],
+      "promocoes": {
+        "desconto_percentual": 25,
+        "validade": "2025-10-15",
+        "codigo": "GOLANG25",
+        "descricao": "25% de desconto em cursos de arquitetura de sistemas distribuídos"
+      },
+      "lives_ao_vivo": [
+        {
+          "titulo": "Goroutines e Channels na Prática",
+          "data": "2025-07-08",
+          "horario": "20:00",
+          "instrutor": "Wesley Williams",
+          "plataforma": "YouTube DIO"
+        },
+        {
+          "titulo": "API com Go e gRPC",
+          "data": "2025-07-22",
+          "horario": "20:00",
+          "instrutor": "Wesley Williams",
+          "plataforma": "YouTube DIO"
+        }
+      ]
+    },
+    {
+      "id": "trilha-024",
+      "nome": "Arquitetura de Software e Design Patterns",
+      "tecnologia": "Arquitetura / Multilingue",
+      "nivel": "Avançado",
+      "numero_de_modulos": 13,
+      "xp_total": 25000,
+      "badges_disponiveis": [
+        "SOLID Principles",
+        "Design Patterns GOF",
+        "Clean Architecture",
+        "DDD Expert",
+        "Software Architect"
+      ],
+      "promocoes": {
+        "desconto_percentual": 15,
+        "validade": "2025-10-31",
+        "codigo": "ARCH15",
+        "descricao": "15% de desconto em mentoria individual de Arquitetura de Software"
+      },
+      "lives_ao_vivo": [
+        {
+          "titulo": "SOLID na Prática com Java",
+          "data": "2025-07-09",
+          "horario": "19:00",
+          "instrutor": "Gleyson Sampaio",
+          "plataforma": "YouTube DIO"
+        },
+        {
+          "titulo": "DDD — Domain Driven Design Simplificado",
+          "data": "2025-07-23",
+          "horario": "20:00",
+          "instrutor": "Gleyson Sampaio",
+          "plataforma": "YouTube DIO"
+        }
+      ]
+    },
+    {
+      "id": "trilha-025",
+      "nome": "Power BI & Analytics",
+      "tecnologia": "Power BI / DAX",
+      "nivel": "Iniciante",
+      "numero_de_modulos": 8,
+      "xp_total": 12000,
+      "badges_disponiveis": [
+        "Data Visualization Basics",
+        "DAX Fundamentals",
+        "Power BI Analyst"
+      ],
+      "promocoes": {
+        "desconto_percentual": 30,
+        "validade": "2025-08-31",
+        "codigo": "PBI30",
+        "descricao": "30% de desconto no simulado PL-300 Microsoft Power BI Data Analyst"
+      },
+      "lives_ao_vivo": [
+        {
+          "titulo": "Dashboards Profissionais com Power BI",
+          "data": "2025-07-10",
+          "horario": "18:00",
+          "instrutor": "Juliana Mascarenhas",
+          "plataforma": "YouTube DIO"
+        },
+        {
+          "titulo": "DAX Avançado — Medidas e Funções de Tempo",
+          "data": "2025-07-24",
+          "horario": "19:00",
+          "instrutor": "Juliana Mascarenhas",
+          "plataforma": "YouTube DIO"
+        }
+      ]
+    },
+    {
+      "id": "trilha-026",
+      "nome": "Testes Automatizados com Selenium e Cypress",
+      "tecnologia": "QA / Automação",
+      "nivel": "Intermediário",
+      "numero_de_modulos": 11,
+      "xp_total": 18000,
+      "badges_disponiveis": [
+        "QA Fundamentals",
+        "Selenium Expert",
+        "Cypress Testing",
+        "QA Automation Engineer"
+      ],
+      "promocoes": {
+        "desconto_percentual": 20,
+        "validade": "2025-09-15",
+        "codigo": "QA20",
+        "descricao": "20% de desconto em curso de Testes de Performance com JMeter"
+      },
+      "lives_ao_vivo": [
+        {
+          "titulo": "Cypress — Testes E2E do Zero",
+          "data": "2025-07-14",
+          "horario": "19:00",
+          "instrutor": "Thiago Poiani",
+          "plataforma": "YouTube DIO"
+        }
+      ]
+    },
+    {
+      "id": "trilha-027",
+      "nome": "Data Analytics com Looker Studio",
+      "tecnologia": "Looker Studio / SQL",
+      "nivel": "Iniciante",
+      "numero_de_modulos": 7,
+      "xp_total": 10000,
+      "badges_disponiveis": [
+        "Analytics Fundamentals",
+        "Looker Studio Specialist",
+        "Data Analyst Junior"
+      ],
+      "promocoes": {
+        "desconto_percentual": 25,
+        "validade": "2025-08-15",
+        "codigo": "LOOKER25",
+        "descricao": "25% de desconto ao combinar com trilha Power BI"
+      },
+      "lives_ao_vivo": [
+        {
+          "titulo": "Looker Studio — Conectando ao BigQuery",
+          "data": "2025-07-08",
+          "horario": "18:00",
+          "instrutor": "Érico Moura",
+          "plataforma": "YouTube DIO"
+        }
+      ]
+    },
+    {
+      "id": "trilha-028",
+      "nome": "PHP com Laravel",
+      "tecnologia": "PHP / Laravel",
+      "nivel": "Iniciante",
+      "numero_de_modulos": 11,
+      "xp_total": 17000,
+      "badges_disponiveis": [
+        "PHP Modern",
+        "Laravel Basics",
+        "Eloquent ORM",
+        "Laravel Developer"
+      ],
+      "promocoes": {
+        "desconto_percentual": 20,
+        "validade": "2025-09-01",
+        "codigo": "LARAVEL20",
+        "descricao": "20% de desconto em cursos de Laravel avançado e Livewire"
+      },
+      "lives_ao_vivo": [
+        {
+          "titulo": "CRUD Completo com Laravel 11",
+          "data": "2025-07-11",
+          "horario": "19:00",
+          "instrutor": "Elvis Leal",
+          "plataforma": "YouTube DIO"
+        },
+        {
+          "titulo": "Autenticação com Laravel Sanctum e Passport",
+          "data": "2025-07-25",
+          "horario": "20:00",
+          "instrutor": "Elvis Leal",
+          "plataforma": "YouTube DIO"
+        }
+      ]
+    },
+    {
+      "id": "trilha-029",
+      "nome": "Rust — Sistemas de Alta Performance",
+      "tecnologia": "Rust",
+      "nivel": "Avançado",
+      "numero_de_modulos": 14,
+      "xp_total": 26500,
+      "badges_disponiveis": [
+        "Rust Fundamentals",
+        "Memory Safety Expert",
+        "Rust Concurrency",
+        "Systems Programmer"
+      ],
+      "promocoes": {
+        "desconto_percentual": 15,
+        "validade": "2025-10-31",
+        "codigo": "RUST15",
+        "descricao": "15% de desconto em cursos de WebAssembly com Rust"
+      },
+      "lives_ao_vivo": [
+        {
+          "titulo": "Por que Rust? — Ownership e Borrowing",
+          "data": "2025-07-15",
+          "horario": "20:00",
+          "instrutor": "Vinícius Moreira",
+          "plataforma": "YouTube DIO"
+        }
+      ]
+    },
+    {
+      "id": "trilha-030",
+      "nome": "Design UX/UI com Figma",
+      "tecnologia": "Figma / UX Design",
+      "nivel": "Iniciante",
+      "numero_de_modulos": 9,
+      "xp_total": 13000,
+      "badges_disponiveis": [
+        "UX Fundamentals",
+        "Figma Designer",
+        "Prototyping Expert",
+        "UX/UI Designer"
+      ],
+      "promocoes": {
+        "desconto_percentual": 25,
+        "validade": "2025-09-15",
+        "codigo": "UXUI25",
+        "descricao": "25% de desconto em cursos de Design System e Acessibilidade Web"
+      },
+      "lives_ao_vivo": [
+        {
+          "titulo": "Figma do Zero — Prototipagem de Alta Fidelidade",
+          "data": "2025-07-12",
+          "horario": "10:00",
+          "instrutor": "Carol Figueiredo",
+          "plataforma": "YouTube DIO"
+        },
+        {
+          "titulo": "Design System na Prática",
+          "data": "2025-07-26",
+          "horario": "10:00",
+          "instrutor": "Carol Figueiredo",
+          "plataforma": "YouTube DIO"
+        }
+      ]
+    },
+    {
+      "id": "trilha-031",
+      "nome": "MLOps — Operacionalizando Modelos de ML",
+      "tecnologia": "MLOps / Python",
+      "nivel": "Avançado",
+      "numero_de_modulos": 16,
+      "xp_total": 31000,
+      "badges_disponiveis": [
+        "MLOps Fundamentals",
+        "MLflow Expert",
+        "Feature Store",
+        "Model Monitoring",
+        "MLOps Engineer"
+      ],
+      "promocoes": {
+        "desconto_percentual": 30,
+        "validade": "2025-09-30",
+        "codigo": "MLOPS30",
+        "descricao": "30% de desconto em trilhas de Engenharia de Dados e Machine Learning"
+      },
+      "lives_ao_vivo": [
+        {
+          "titulo": "MLflow — Rastreamento de Experimentos na Prática",
+          "data": "2025-07-17",
+          "horario": "19:00",
+          "instrutor": "Lucas Viana",
+          "plataforma": "YouTube DIO"
+        },
+        {
+          "titulo": "CI/CD para Modelos de ML com GitHub Actions",
+          "data": "2025-07-31",
+          "horario": "20:00",
+          "instrutor": "Lucas Viana",
+          "plataforma": "YouTube DIO"
+        }
+      ]
+    },
+    {
+      "id": "trilha-032",
+      "nome": "Infraestrutura como Código com Terraform",
+      "tecnologia": "Terraform / IaC",
+      "nivel": "Intermediário",
+      "numero_de_modulos": 10,
+      "xp_total": 18500,
+      "badges_disponiveis": [
+        "IaC Fundamentals",
+        "Terraform Core",
+        "Terraform Modules Expert",
+        "Cloud Infrastructure Engineer"
+      ],
+      "promocoes": {
+        "desconto_percentual": 20,
+        "validade": "2025-10-01",
+        "codigo": "TERRA20",
+        "descricao": "20% de desconto em cursos avançados de Pulumi e Ansible"
+      },
+      "lives_ao_vivo": [
+        {
+          "titulo": "Terraform — Provisionando AWS do Zero",
+          "data": "2025-07-16",
+          "horario": "19:00",
+          "instrutor": "Denilson Bonatti",
+          "plataforma": "YouTube DIO"
+        }
+      ]
+    }
+  ],
+  "meta": {
+    "total_trilhas": 32,
+    "atualizado_em": "2025-07-07",
+    "fonte": "DIO — Digital Innovation One (fictício)",
+    "url": "https://web.dio.me/"
+  }
+}

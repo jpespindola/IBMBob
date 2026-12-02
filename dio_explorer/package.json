@@ -1,0 +1,22 @@
+{
+  "name": "dio-explorer",
+  "version": "1.0.0",
+  "description": "Scripts CLI para os slash commands da DIO Explorer",
+  "scripts": {
+    "trilha": "ts-node src/trilha.ts",
+    "desafio": "ts-node src/desafio.ts",
+    "certificado": "ts-node src/certificado.ts",
+    "build": "tsc",
+    "typecheck": "tsc --noEmit",
+    "test": "jest --config jest.config.js",
+    "test:ci": "jest --config jest.config.js --forceExit"
+  },
+  "devDependencies": {
+    "@types/jest": "^30.0.0",
+    "@types/node": "^20.14.0",
+    "jest": "^30.5.2",
+    "ts-jest": "^29.4.14",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.4.5"
+  }
+}
